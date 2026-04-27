@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/niloufar-dev](https://github.com/niloufar-dev)
 
-- 💬 Ask me about **Html,css**
+- 💬 Ask me about **Html,css,js**
 
 - 📫 How to reach me **mohammadiniloofar80@gmail.com**
 
